@@ -1,0 +1,41 @@
+/* Main card */
+.main {
+  max-width: 380px;
+  margin: 20px auto 30px auto; /* pulls card up under banner */
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* City name */
+.main h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0b2c5d;
+  margin-bottom: 20px;
+}
+
+/* Weather result container */
+.weatherResult {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Weather icon */
+.weatherIcon {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 12px;
+}
+
+/* Temperature */
+.weatherTemp {
+  font-size: 42px;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
